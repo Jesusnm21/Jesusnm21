@@ -1,49 +1,135 @@
+
 <div align="center">
 
-  <h1>Hola, soy Jesús</h1>
-  <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%2306B4FC&size=24&center=true&vCenter=true&lines=Desarrollador+Web;Desarrollador+Móvil" alt="Typing Animation" />
-</p>
-  <p>
-   🎨 Combinando diseño y funcionalidad para experiencias de usuario únicas<br>
-   📱 Creando aplicaciones y proyectos que integran tecnología moderna y diseño intuitivo
-  </p>
+# Hola, soy Jesús Navarrete 👋
+
+### Full Stack Developer | Software Developer
+
+**Desarrollo Web · Aplicaciones Móviles · Software de Escritorio · Inteligencia Artificial**
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Construyendo+soluciones+digitales;Transformando+ideas+en+software;Dise%C3%B1o%2C+tecnolog%C3%ADa+e+innovaci%C3%B3n" alt="Presentación animada" />
+
+Desarrollo soluciones digitales que combinan **ingeniería de software, diseño intuitivo y tecnologías modernas**, con especial interés en crear productos útiles, eficientes y escalables.
+
+[![Portfolio](https://img.shields.io/badge/Portafolio-Visitar-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luminous-crepe-f48b12.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Jesusnm21-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jesusnm21)
+
 </div>
 
 ---
 
-## 🚀 Sobre mí
-- 💻 Me especializo en el desarrollo de aplicaciones y proyectos que integran soluciones prácticas 
-      con interfaces intuitivas.
-- 🎨  Creo experiencias de usuario atractivas y eficientes al combinar diseño moderno con   
-       tecnología avanzada.
----
+## 👨‍💻 Sobre mí
 
-<h2>🚀 Lenguajes y herramientas que utilizo:</h2>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="42" height="42" /></a>
-<a target="_blank" href="https://reactnative.dev/img/header_logo.svg" style="display: inline-block;"><img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
-</p>
+Soy desarrollador de software con experiencia en la creación de **aplicaciones web, móviles y de escritorio**, participando en diferentes etapas del desarrollo: diseño de interfaces, lógica de negocio, APIs REST, gestión de bases de datos, integración de servicios y despliegue.
 
+Me interesa especialmente construir soluciones que conecten una arquitectura técnica sólida con una experiencia de usuario clara y atractiva.
 
-## 📊 Estadísticas
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=Jesusnm21&show_icons=true&locale=en" alt="Jesusnm21" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Jesusnm21&show_icons=true&locale=en&layout=compact" alt="Jesusnm21" /></p>
-
+- 💻 Desarrollo de soluciones **Full Stack**, desde el frontend hasta el backend.
+- 🤖 Integración de **inteligencia artificial**, automatización y procesamiento de información.
+- 📱 Creación de aplicaciones multiplataforma con **Flutter**.
+- ⚙️ Diseño e implementación de **APIs REST** y servicios backend.
+- 🗄️ Modelado de bases de datos e integración de servicios.
+- 🎨 Interés por el **UI/UX**, la accesibilidad y las interfaces modernas.
+- 🚀 Aprendizaje continuo y enfoque en la calidad del software.
 
 ---
 
+## 🛠️ Stack tecnológico
+
+### Lenguajes de programación
+
+![Languages](https://skillicons.dev/icons?i=python,js,ts,dart,java,php,html,css&perline=8)
+
+### Frontend y desarrollo móvil
+
+![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind,flutter,androidstudio,figma&perline=6)
+
+### Backend y APIs
+
+![Backend](https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express&perline=5)
+
+### Bases de datos e infraestructura
+
+![Infrastructure](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,linux,git,github&perline=8)
+
+### Herramientas de desarrollo
+
+![Tools](https://skillicons.dev/icons?i=vscode,postman,githubactions,figma&perline=4)
+
+---
+
+## 🚀 Proyectos destacados
+
+### 🎙️ Meridian Meet — Asistente inteligente para reuniones
+
+Aplicación de escritorio para Windows orientada a optimizar la gestión de reuniones mediante **captura de audio, transcripción local, identificación de participantes y generación de minutas asistida por inteligencia artificial**.
+
+**Tecnologías:** Python · React · Faster-Whisper · SpeechBrain · Integración de IA
+
+**Características principales:**
+- Captura y procesamiento de audio.
+- Transcripción automática y subtítulos en vivo.
+- Identificación de intervenciones por participante.
+- Generación de minutas y análisis semántico.
+- Gestión y exportación de información.
+
+🌐 [Conocer Meridian Meet](https://meridian-meet.com.mx/)
+
+### 🧩 Totem API — Backend para gestión y procesamiento de imágenes
+
+Servicio backend desarrollado con **FastAPI**, orientado a la autenticación de usuarios, administración de plantillas y procesamiento de imágenes mediante servicios de almacenamiento compatibles con S3.
+
+**Tecnologías:** Python · FastAPI · PostgreSQL · Redis · Docker · MinIO
+
+**Características principales:**
+- Autenticación JWT y OAuth con Google.
+- APIs REST para gestión de recursos.
+- Almacenamiento de imágenes compatible con S3.
+- Procesamiento e integración de imágenes.
+- Arquitectura de servicios contenerizada.
+
+### 📝 WiseAgend — Gestión de notas y productividad
+
+Aplicación móvil desarrollada con **Flutter**, enfocada en la organización de información y la creación de notas enriquecidas.
+
+**Tecnologías:** Flutter · Dart · Python · Flask
+
+**Características principales:**
+- Editor de texto enriquecido.
+- Organización por categorías y etiquetas.
+- Gestión y edición de notas.
+- Integración con servicios backend.
+
+---
+
+## 📊 Actividad en GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jesusnm21&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Estadísticas de GitHub" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jesusnm21&layout=compact&theme=github_dark&hide_border=true" alt="Lenguajes utilizados" />
+
+</div>
+
+> Las estadísticas reflejan únicamente la actividad y los repositorios que GitHub puede contabilizar; no representan la totalidad de mi experiencia técnica.
+
+---
+
+## 🤝 Conectemos
+
+Me interesa colaborar en proyectos de **desarrollo de software, aplicaciones multiplataforma, soluciones Full Stack e integración de inteligencia artificial**.
+
+Puedes explorar mi trabajo y conocer más sobre los proyectos que desarrollo:
+
+🌐 **Portafolio:** [Explorar proyectos](https://luminous-crepe-f48b12.netlify.app/)
+
+💻 **GitHub:** [github.com/Jesusnm21](https://github.com/Jesusnm21)
+
+<div align="center">
+
+---
+
+**Construyendo software con propósito, creatividad y atención al detalle.**
+
+</div>
